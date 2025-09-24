@@ -1,0 +1,1 @@
+{"version":3,"file":"SpotAllocationService.d.ts","sourceRoot":"","sources":["SpotAllocationService.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAE,MAAM,0BAA0B,CAAC;AACvD,OAAO,EAAE,OAAO,EAAE,MAAM,sBAAsB,CAAC;AAE/C,qBAAa,qBAAqB;IAClB,OAAO,CAAC,KAAK;gBAAL,KAAK,EAAE,WAAW,EAAE;IAExC,iBAAiB,CAAC,OAAO,EAAE,OAAO,GAAG,WAAW,GAAG,IAAI;CAK1D"}

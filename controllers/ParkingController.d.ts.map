@@ -1,0 +1,1 @@
+{"version":3,"file":"ParkingController.d.ts","sourceRoot":"","sources":["ParkingController.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,iBAAiB,EAAE,MAAM,+BAA+B,CAAC;AAGlE,qBAAa,iBAAiB;IACd,OAAO,CAAC,iBAAiB;gBAAjB,iBAAiB,EAAE,iBAAiB;IAElD,OAAO,CAAC,SAAS,EAAE,MAAM,EAAE,WAAW,EAAE,MAAM;IAK9C,QAAQ,CAAC,SAAS,EAAE,MAAM;IAIhC,iBAAiB;CAGpB"}

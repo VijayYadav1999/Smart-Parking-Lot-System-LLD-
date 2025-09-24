@@ -1,0 +1,1 @@
+{"version":3,"file":"Vehicle.d.ts","sourceRoot":"","sources":["Vehicle.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,WAAW,GAAG,YAAY,GAAG,KAAK,GAAG,KAAK,CAAC;AAEvD,qBAAa,OAAO;IAEL,EAAE,EAAE,MAAM;IACV,IAAI,EAAE,WAAW;gBADjB,EAAE,EAAE,MAAM,EACV,IAAI,EAAE,WAAW;CAE/B"}
